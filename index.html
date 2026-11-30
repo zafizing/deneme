@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>İspanyolca A1–A2 Testleri</title>
+<style>
+:root{--bg:#fdfcf9;--card:#ffffff;--tx:#232733;--mu:#6b7080;--bd:#ebe7de;--ac:#d2492e;--ok:#1f8f4e;--okb:#e8f7ee;--no:#c0392b;--nob:#fdecea;--exb:#fff6e8;--op:#faf8f3;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:25;display:flex;align-items:center;gap:12px;padding:12px 20px;background:var(--bg);border-bottom:1px solid var(--bd)}
+header b{flex:1;font-size:18px;letter-spacing:-.01em}
+button{font:inherit;color:inherit;cursor:pointer}
+.ib{border:1px solid var(--bd);background:var(--card);border-radius:10px;padding:7px 14px;display:flex;gap:6px;align-items:center}
+.ib:hover{border-color:var(--ac)}
+.ib span{display:inline-block}.sp{animation:r .5s}@keyframes r{to{transform:rotate(360deg)}}
+#mb{display:none}
+.wrap{display:flex;gap:28px;max-width:1080px;margin:0 auto;padding:20px}
+nav{width:250px;flex:none;position:sticky;top:calc(76px + env(safe-area-inset-top,0px));align-self:flex-start;max-height:calc(100vh - 100px);overflow:auto}
+nav h3{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--mu);margin:14px 12px 6px}
+nav h3:first-child{margin-top:0}
+nav button{display:block;width:100%;text-align:left;border:0;background:none;padding:8px 12px;border-radius:8px;color:var(--mu);font-size:15px}
+nav button:hover{color:var(--tx)}
+nav button.on{background:var(--card);color:var(--tx);font-weight:600;box-shadow:0 0 0 1px var(--bd)}
+main{flex:1;min-width:0;max-width:720px}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--ac);border:1px solid var(--ac);border-radius:99px;padding:1px 10px}
+h1{margin:8px 0 4px;font-size:28px;letter-spacing:-.02em;line-height:1.2}
+.d{margin:0 0 14px;color:var(--mu)}
+.sc{font-size:14px;color:var(--mu);margin-bottom:18px;padding:10px 14px;background:var(--card);border:1px solid var(--bd);border-radius:10px}
+.sc b.ok{color:var(--ok)}.sc b.no{color:var(--no)}
+.q{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 18px;margin-bottom:12px;box-shadow:0 1px 2px rgba(60,50,30,.05)}
+.t{font-size:17px;margin-bottom:8px}.n{color:var(--mu);font-size:13px;margin-right:8px}
+small{color:var(--mu)}
+.op{display:block;width:100%;text-align:left;padding:10px 14px;margin:6px 0;border:1px solid var(--bd);background:var(--op);border-radius:10px}
+.op:hover:not(:disabled){border-color:var(--ac)}
+.op.ok{border-color:var(--ok);background:var(--okb)}
+.op.no{border-color:var(--no);background:var(--nob)}
+.op:disabled{cursor:default;color:var(--tx)}
+.fb{font-size:14px;margin-top:8px}
+.ex{margin-top:10px;padding:10px 14px;background:var(--exb);border-left:3px solid var(--ac);border-radius:8px;font-size:14px}
+.ex p{margin:6px 0 0}.ex .rl{color:var(--mu)}
+.sh{border:0;background:none;color:var(--mu);font-size:14px;padding:4px 0;text-decoration:underline}
+.sc{position:sticky;top:calc(64px + env(safe-area-inset-top,0px));z-index:20;margin-bottom:12px;box-shadow:0 6px 14px -6px rgba(60,50,30,.18)}
+html{scroll-padding-top:calc(190px + env(safe-area-inset-top,0px))}
+.sec{font-size:12px;color:var(--mu);margin-left:8px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.tb{border:1px solid var(--bd);background:var(--card);border-radius:99px;padding:6px 14px;font-size:14px}
+.tb.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.sr{display:flex;gap:4px 14px;flex-wrap:wrap;align-items:center}.sr .pc{margin-left:auto;font-weight:700;color:var(--tx)}
+.sr .ok{color:var(--ok)}.sr .no{color:var(--no)}
+.bar{display:flex;height:6px;background:var(--bd);border-radius:9px;overflow:hidden;margin-top:8px}.bar i{background:var(--ok);display:block}.bar i.r{background:var(--no)}
+.ac{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.ab{border:1px solid var(--bd);background:var(--op);border-radius:8px;min-width:34px;padding:3px 8px}
+.in{flex:1;min-width:0;font:inherit;padding:9px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--op);color:var(--tx)}
+.in:focus{outline:2px solid var(--ac);outline-offset:-1px}.in.ok{border-color:var(--ok);background:var(--okb)}.in.no{border-color:var(--no);background:var(--nob)}.in.am{border-color:#d9a21b;background:#fff7dc}
+.wr{display:flex;gap:8px;align-items:center;margin:6px 0}.wr label{width:100px;flex:none;font-size:14px;color:var(--mu)}
+.ans{font-size:13px;color:var(--ok);white-space:nowrap}
+.ck{background:var(--ac);color:#fff;border:0;border-radius:10px;padding:8px 16px;margin-top:6px}
+nav h4{font-size:13px;font-weight:700;margin:14px 12px 4px}nav button.sub{padding-left:22px;font-size:14px}
+@media(max-width:820px){#mb{display:flex}.wrap{padding:14px}h1{font-size:23px}
+nav{position:fixed;z-index:40;left:0;top:0;bottom:0;max-height:none;height:100dvh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;width:274px;background:var(--card);padding:calc(16px + env(safe-area-inset-top,0px)) 12px calc(32px + env(safe-area-inset-bottom,0px));transform:translateX(-105%);transition:transform .2s;box-shadow:4px 0 24px rgba(0,0,0,.14)}
+body.open nav{transform:none}body.open{overflow:hidden}}
+</style></head>
+<body>
+<header><button id="mb" class="ib" aria-label="Menü">☰</button><b>¡Hola! Español A1–A2</b><button id="rf" class="ib"><span>↻</span> Yenile</button></header>
+<div class="wrap"><nav id="nav"></nav><main id="main"></main></div>
+<script>
+const $=s=>document.querySelector(s),R=n=>Math.floor(Math.random()*n),P=a=>a[R(a.length)],U=a=>[...new Set(a)],
+S=a=>{a=[...a];for(let i=a.length;i>1;){const j=R(i--);[a[i],a[j]]=[a[j],a[i]]}return a},
+cap=s=>s[0].toUpperCase()+s.slice(1),
+mk=(t,c,d,e)=>{const o=S([c,...S(U(d).filter(x=>x!=c)).slice(0,3)]);return{t,o,a:o.indexOf(c),e}},
+pz=s=>Object.fromEntries(s.split(";").map(x=>{const[a,b]=x.split(":");return[a,b.split(",")]})),
+kv=s=>Object.fromEntries(s.split(",").map(x=>x.split("=")));
+const SJ=[["Yo"],["Tú"],["Él","Ella","Ana","Carlos","Mi madre","El profesor","Mi amigo"],["Nosotros","Mi familia y yo","Ana y yo","Mis amigos y yo"],["Vosotros","Vosotras","Pedro y tú","Tú y Ana"],["Ellos","Ellas","Los niños","Mis amigos","Ana y Luis","Los profesores"]];
+const PR=new Proxy(SJ,{get:(t,k)=>typeof k=="string"&&/^\d$/.test(k)?P(t[k]):t[k]});
+const M=kv("hablar=konuşmak,comer=yemek,vivir=yaşamak,trabajar=çalışmak,estudiar=ders çalışmak,beber=içmek,escribir=yazmak,abrir=açmak,cantar=şarkı söylemek,bailar=dans etmek,comprar=satın almak,vender=satmak,aprender=öğrenmek,correr=koşmak,viajar=seyahat etmek,escuchar=dinlemek,mirar=bakmak,llamar=aramak,cocinar=yemek pişirmek,necesitar=ihtiyaç duymak,esperar=beklemek,usar=kullanmak,limpiar=temizlemek,subir=çıkmak,buscar=aramak,llegar=varmak,empezar=başlamak,sacar=çıkarmak,pagar=ödemek,tocar=çalmak,almorzar=öğle yemeği yemek,practicar=pratik yapmak,ser=olmak,estar=bulunmak,ir=gitmek,tener=sahip olmak,hacer=yapmak,querer=istemek,poder=-ebilmek,dormir=uyumak,pedir=istemek,venir=gelmek,decir=söylemek,salir=çıkmak,poner=koymak,ver=görmek,saber=bilmek,dar=vermek,jugar=oynamak,pensar=düşünmek,volver=dönmek,seguir=devam etmek,leer=okumak,traer=getirmek,romper=kırmak,morir=ölmek,cubrir=örtmek,descubrir=keşfetmek,resolver=çözmek,creer=inanmak,oír=duymak,levantarse=kalkmak,ducharse=duş almak,llamarse=adı olmak,acostarse=yatmak,despertarse=uyanmak,vestirse=giyinmek,sentarse=oturmak,lavarse=yıkanmak,afeitarse=tıraş olmak,acabar=bitirmek");
+const mn=v=>M[v]?" – "+M[v]:"";
+const NO="libro m,casa f,mesa f,coche m,perro m,gato m,ciudad f,problema m,idea f,pregunta f,día m,mapa m,lápiz m,tren m,flor f,silla f,ventana f,ordenador m,mujer f,hombre m,niño m,profesor m,clase f,escuela f,calle f,parque m,tienda f,amigo m,mes m,papel m,animal m,color m,árbol m,bolígrafo m,cuaderno m,playa f".split(",").map(x=>x.split(" "));
+const plr=w=>/[aeiou]$/.test(w)?w+"s":w.endsWith("z")?w.slice(0,-1)+"ces":w+"es";
+/* conjugation engine */
+const EN={pr:{ar:"o,as,a,amos,áis,an",er:"o,es,e,emos,éis,en",ir:"o,es,e,imos,ís,en"},in:{ar:"é,aste,ó,amos,asteis,aron",er:"í,iste,ió,imos,isteis,ieron"},im:{ar:"aba,abas,aba,ábamos,abais,aban",er:"ía,ías,ía,íamos,íais,ían"}};
+function reg(v,t){v=v.replace(/se$/,"");const y=v.slice(-2),s=v.slice(0,-2),k=y=="ar"?"ar":y=="ir"&&t=="pr"?"ir":"er",f=EN[t][k].split(",").map(e=>s+e);if(t=="in"&&k=="ar"){const l=s.slice(-1);f[0]=s.slice(0,-1)+({c:"qu",g:"gu",z:"c"}[l]||l)+"é"}return f}
+const st6=(s,j)=>[s+"e",s+"iste",s+"o",s+"imos",s+"isteis",s+(j?"eron":"ieron")];
+const IN=pz("ser:fui,fuiste,fue,fuimos,fuisteis,fueron;dar:di,diste,dio,dimos,disteis,dieron;ver:vi,viste,vio,vimos,visteis,vieron;hacer:hice,hiciste,hizo,hicimos,hicisteis,hicieron;pedir:pedí,pediste,pidió,pedimos,pedisteis,pidieron;dormir:dormí,dormiste,durmió,dormimos,dormisteis,durmieron;leer:leí,leíste,leyó,leímos,leísteis,leyeron;seguir:seguí,seguiste,siguió,seguimos,seguisteis,siguieron");
+IN.ir=IN.ser;
+"estar:estuv,tener:tuv,poder:pud,poner:pus,venir:vin,querer:quis,saber:sup".split(",").forEach(x=>{const[a,b]=x.split(":");IN[a]=st6(b)});
+"decir:dij,traer:traj".split(",").forEach(x=>{const[a,b]=x.split(":");IN[a]=st6(b,1)});
+const IR={in:IN,im:pz("ser:era,eras,era,éramos,erais,eran;ir:iba,ibas,iba,íbamos,ibais,iban;ver:veía,veías,veía,veíamos,veíais,veían"),
+pr:pz("ser:soy,eres,es,somos,sois,son;estar:estoy,estás,está,estamos,estáis,están;ir:voy,vas,va,vamos,vais,van;tener:tengo,tienes,tiene,tenemos,tenéis,tienen;hacer:hago,haces,hace,hacemos,hacéis,hacen;querer:quiero,quieres,quiere,queremos,queréis,quieren;poder:puedo,puedes,puede,podemos,podéis,pueden;dormir:duermo,duermes,duerme,dormimos,dormís,duermen;pedir:pido,pides,pide,pedimos,pedís,piden;venir:vengo,vienes,viene,venimos,venís,vienen;decir:digo,dices,dice,decimos,decís,dicen;salir:salgo,sales,sale,salimos,salís,salen;poner:pongo,pones,pone,ponemos,ponéis,ponen;ver:veo,ves,ve,vemos,veis,ven;saber:sé,sabes,sabe,sabemos,sabéis,saben;dar:doy,das,da,damos,dais,dan;jugar:juego,juegas,juega,jugamos,jugáis,juegan;pensar:pienso,piensas,piensa,pensamos,pensáis,piensan;volver:vuelvo,vuelves,vuelve,volvemos,volvéis,vuelven;empezar:empiezo,empiezas,empieza,empezamos,empezáis,empiezan;despertarse:despierto,despiertas,despierta,despertamos,despertáis,despiertan;acostarse:acuesto,acuestas,acuesta,acostamos,acostáis,acuestan;vestirse:visto,vistes,viste,vestimos,vestís,visten;sentarse:siento,sientas,sienta,sentamos,sentáis,sientan")};
+const C=(v,t)=>IR[t][v]||reg(v,t);
+const RA="hablar comer vivir trabajar estudiar beber escribir abrir cantar bailar comprar vender aprender correr viajar escuchar mirar llamar cocinar necesitar esperar usar limpiar subir".split(" "),
+SP="buscar llegar empezar sacar pagar tocar almorzar practicar jugar".split(" "),
+RFL="levantarse ducharse llamarse acostarse despertarse vestirse sentarse lavarse afeitarse".split(" "),
+PI=kv("hacer=hecho,decir=dicho,ver=visto,poner=puesto,escribir=escrito,abrir=abierto,volver=vuelto,romper=roto,morir=muerto,cubrir=cubierto,descubrir=descubierto,resolver=resuelto"),
+GE=kv("ir=yendo,pedir=pidiendo,decir=diciendo,seguir=siguiendo,venir=viniendo,dormir=durmiendo,morir=muriendo,ver=viendo");
+const g=v=>{const s=v.slice(0,-2);return GE[v]||(v.endsWith("ar")?s+"ando":/[aeo]$/.test(s)?s+"yendo":s+"iendo")},
+pp=v=>{const s=v.slice(0,-2);return PI[v]||(v.endsWith("ar")?s+"ado":/[aeo]$/.test(s)?s+"ído":s+"ido")},
+wp=v=>{const s=v.slice(0,-2),a=v.endsWith("ar");return PI[v]?s+(a?"ado":"ido"):s+(a?"ido":"ado")};
+const PV=RA.concat(Object.keys(PI),["leer","traer","creer","oír"]),
+GV=RA.concat("leer,creer,traer,oír,ir,pedir,decir,seguir,dormir,venir,ver,morir".split(",")),
+IA=RA.concat("hacer,salir,venir,ver,dormir,ir".split(",")),
+IRPV=Object.keys(IR.pr).filter(v=>!/se$/.test(v));
+/* question generators (e = açıklama) */
+const TZ={pr:"Presente",in:"Indefinido",im:"Imperfecto"};
+const cjE=(v,t,p,f)=>{const b=v.replace(/se$/,""),s=b.slice(0,-2);return `${PR[p]} öznesi için <b>${b}</b> fiilinin ${TZ[t]} çekimi <b>${f[p]}</b> olur. `+(IR[t][v]?"Bu fiil bu zamanda düzensizdir, çekimi ezberlenmelidir.":f[p].startsWith(s)?`Düzenli fiil: kök <b>${s}-</b> + ek <b>-${f[p].slice(s.length)}</b>.`:"Düzenli fiil; yazım kuralı gereği kökte ses korunur (c→qu, g→gu, z→c).")};
+const cj=(L,t)=>()=>{const v=P(L),p=R(6),f=C(v,t);return mk(`${PR[p]} <b>____</b> (${v}${mn(v)})`,f[p],f.filter((_,i)=>i!=p),cjE(v,t,p,f))};
+const H=["he","has","ha","hemos","habéis","han"];
+const pf=()=>{const v=P(PV),p=R(6),s=pp(v);return mk(`${PR[p]} <b>____</b> (${v}${mn(v)})`,H[p]+" "+s,[H[(p+1)%6]+" "+s,H[(p+3)%6]+" "+s,H[p]+" "+wp(v)],`Pretérito perfecto = haber (${PR[p]} için <b>${H[p]}</b>) + participio. ${v} fiilinin participio hali <b>${s}</b>${PI[v]?" (düzensiz)":v.endsWith("ar")?" (-ar → -ado)":" (-er/-ir → -ido)"}.`)};
+const ia=()=>{const v=P(IA),p=R(6),f=C("ir","pr");return mk(`${PR[p]} <b>____</b> (${v}${mn(v)})`,`${f[p]} a ${v}`,[`${f[(p+1)%6]} a ${v}`,`${f[(p+3)%6]} a ${v}`,`${f[p]} ${v}`,`${f[p]} a ${g(v)}`],`Yakın gelecek: ir çekilir (${PR[p]} için <b>${f[p]}</b>) + <b>a</b> + mastar (<b>${v}</b>). “a” unutulmamalı ve fiil çekilmemelidir.`)};
+const ab=()=>{const v=P(IA),p=R(6),f=C("acabar","pr");return mk(`${PR[p]} <b>____</b> (${v}${mn(v)}) <small>[az önce]</small>`,`${f[p]} de ${v}`,[`${f[(p+1)%6]} de ${v}`,`${f[(p+3)%6]} de ${v}`,`${f[p]} ${v}`,`${f[p]} a ${v}`],`Yakın geçmiş: acabar çekilir (${PR[p]} için <b>${f[p]}</b>) + <b>de</b> + mastar. “a” değil “de” kullanılır (ir a ile karıştırma).`)};
+const ge=()=>{const v=P(GV),p=R(6),E=C("estar","pr"),s=v.slice(0,-2),w=v.endsWith("ar")?s+"iendo":(GE[v]||/[aeo]$/.test(s)?s+"iendo":s+"ando");return mk(`${PR[p]} <b>____</b> (${v}${mn(v)}) <small>[şu an]</small>`,`${E[p]} ${g(v)}`,[`${E[(p+1)%6]} ${g(v)}`,`${E[(p+4)%6]} ${g(v)}`,`${E[p]} ${w}`],`Şu an yapılan eylem: estar çekilir (${PR[p]} için <b>${E[p]}</b>) + gerundio. ${v} → <b>${g(v)}</b> (${GE[v]?"düzensiz":v.endsWith("ar")?"-ar → -ando":/[aeo]$/.test(s)?"ünlüden sonra -iendo → -yendo":"-er/-ir → -iendo"}).`)};
+const RF=["me","te","se","nos","os","se"];
+const rq=()=>{const v=P(RFL),p=R(6),b=C(v,"pr"),f=b.map((x,i)=>RF[i]+" "+x);return mk(`${PR[p]} <b>____</b> (${v}${mn(v)})`,f[p],[f[(p+1)%6],f[(p+3)%6],RF[(p+1)%6]+" "+b[p],f[(p+4)%6]],`Dönüşlü fiilde zamir özneye uyar (${PR[p]} → <b>${RF[p]}</b>) ve çekimli fiilin önüne gelir: <b>${f[p]}</b>.${IR.pr[v]?" Bu fiilde ayrıca kök değişimi vardır.":""}`)};
+const SER="estudiante,de Turquía,de España,amable,joven,inteligente,fuerte,responsable,importante,turista,optimista,grande".split(","),
+EST="en casa,en el parque,en clase,en Madrid,en la playa,aquí,allí,bien,mal,de vacaciones,en el trabajo,en la oficina".split(","),
+TEN="hambre,sed,sueño,frío,calor,miedo,prisa,razón,un perro,dos hermanos,veinte años,un coche".split(",");
+const SR={ser:"Ser; kimlik, meslek, uyruk, köken ve kalıcı özellikler için kullanılır.",estar:"Estar; yer ve geçici durum/duygu için kullanılır.",tener:"Tener; sahip olma, yaş ve hambre, sed, frío, calor gibi durumlar için kullanılır (Türkçede “aç olmak”, İspanyolca’da “açlığa sahip olmak”)."};
+const sv=(L,v,o)=>()=>{const p=R(6),f=C(v,"pr"),x=C(o,"pr"),it=P(L);return mk(`${PR[p]} <b>____</b> ${it}.`,f[p],[x[p],f[(p+1)%6],x[(p+2)%6],f[(p+3)%6]],`${PR[p]} öznesiyle ${v} fiili <b>${f[p]}</b> olur. ${SR[v]}`)};
+const sve=()=>R(2)?sv(SER,"ser","estar")():sv(EST,"estar","ser")();
+const PL=["en la casa","en mi clase","en el parque","en la ciudad","en el centro","en la oficina"];
+const hy=()=>{const[w,g]=P(NO),pl=R(2),a=R(2),m=g=="m",ar=a?(pl?(m?"unos":"unas"):(m?"un":"una")):(pl?(m?"los":"las"):(m?"el":"la")),n=pl?plr(w):w,pc=P(PL);return mk(a?`${cap(pc)} <b>____</b> ${ar} ${n}.`:`${cap(ar)} ${n} <b>____</b> ${pc}.`,a?"hay":pl?"están":"está",["hay","está","están","es"],a?`Belirsiz tanımlık (${ar}) ile bir şeyin <b>varlığı</b> bildirilir: <b>hay</b> (tekil ve çoğulda aynıdır).`:`Belirli tanımlık (${ar}) ile bilinen bir şeyin <b>yeri</b> söylenir: estar kullanılır, ${pl?"çoğul → <b>están</b>":"tekil → <b>está</b>"}.`)};
+const ART=[["el","la","los","las"],["un","una","unos","unas"]],LB=["belirli","belirsiz"];
+const ar=()=>{const[w,g]=P(NO),d=R(2),pl=R(2),an=ART[d][pl*2+(g=="f"?1:0)];return mk(`<b>____</b> ${pl?plr(w):w} <small>(${LB[d]}, ${pl?"çoğul":"tekil"})</small>`,an,ART[d],`<b>${w}</b> ${g=="m"?"eril (m)":"dişil (f)"} bir isimdir. ${LB[d]} ${pl?"çoğul":"tekil"} tanımlık: <b>${an}</b>.`)};
+const pqE=(w,p)=>`<b>${w}</b> → <b>${p}</b>. `+(w.endsWith("z")?"-z ile biten isimlerde z → c olur ve -es eklenir (lápiz → lápices).":/[aeiou]$/.test(w)?"Ünlüyle biten isimlere -s eklenir.":"Ünsüzle biten isimlere -es eklenir.");
+const pq=()=>{const[w]=P(NO),p=plr(w);return R(2)?mk(`Çoğul hali: <b>${w}</b>`,p,[w+"s",w+"es",w,w.slice(0,-1)+"s",w.slice(0,-1)+"es",w+"as"],pqE(w,p)):mk(`Tekil hali: <b>${p}</b>`,w,[p.slice(0,-2),p.slice(0,-1)+"e",w+"e",w+"es",w+"s"],pqE(w,p))};
+const PO=(p,g,pl)=>["mi","tu","su","nuestr","vuestr","su"][p]+(p==3||p==4?(g=="m"?"o":"a"):"")+(pl?"s":"");
+const ps=()=>{const[w,g]=P(NO),p=R(6),pl=R(2);return mk(`(${["yo","tú","él / ella","nosotros","vosotros","ellos"][p]}) <b>____</b> ${pl?plr(w):w}`,PO(p,g,pl),[0,1,2,3,4,5].map(i=>PO(i,g,pl)).concat(PO(p,g,!pl),PO(p,g=="m"?"f":"m",pl)),`Sahip “${["yo","tú","él / ella","nosotros","vosotros","ellos"][p]}” olduğu için <b>${PO(p,g,pl)}</b>. İyelik sıfatı sahibe değil, sahip olunan isme uyar: ${pl?"isim çoğul olduğu için -s alır":"isim tekil"}${p==3||p==4?`; nuestro/vuestro ayrıca ismin cinsiyetine uyar (${g=="m"?"eril → -o":"dişil → -a"})`:""}.`)};
+const DM=[["este","esta","estos","estas"],["ese","esa","esos","esas"],["aquel","aquella","aquellos","aquellas"]],DL=["bu – yakın","şu – orta","o – uzak"];
+const dq=()=>{const[w,g]=P(NO),d=R(3),pl=R(2),an=DM[d][pl*2+(g=="f"?1:0)];return mk(`<b>____</b> ${pl?plr(w):w} <small>(${DL[d]})</small>`,an,DM[d],`<b>${w}</b> ${g=="m"?"eril":"dişil"} ve ${pl?"çoğul":"tekil"} olduğu için <b>${an}</b>. Uzaklık: ${DL[d]}.`)};
+const IO=["me","te","le","nos","os","les"],AI=["A mí","A ti","A él","A nosotros","A vosotros","A ellos"],
+GS="el café,la música,el fútbol,bailar,el chocolate,la playa,leer,cantar,el cine".split(","),
+GP="los gatos,las películas,los libros,las frutas,los deportes,los idiomas,las fiestas,los viajes".split(",");
+const gu=()=>{const pl=R(2),it=P(pl?GP:GS),p=R(6),v=pl?"gustan":"gusta",w=pl?"gusta":"gustan";return mk(`${AI[p]} <b>____</b> ${it}.`,`${IO[p]} ${v}`,[`${IO[p]} ${w}`,`${IO[(p+1)%6]} ${v}`,`${IO[(p+3)%6]} ${v}`],`Gustar’da zamir kişiyi gösterir (${AI[p].toLowerCase()} → <b>${IO[p]}</b>); fiil ise sevilen şeye uyar: “${it}” ${pl?"çoğul → <b>gustan</b>":"tekil (veya mastar) → <b>gusta</b>"}.`)};
+const U0="cero,uno,dos,tres,cuatro,cinco,seis,siete,ocho,nueve,diez,once,doce,trece,catorce,quince,dieciséis,diecisiete,dieciocho,diecinueve,veinte,veintiuno,veintidós,veintitrés,veinticuatro,veinticinco,veintiséis,veintisiete,veintiocho,veintinueve".split(","),TN="treinta,cuarenta,cincuenta,sesenta,setenta,ochenta,noventa".split(",");
+const n2=n=>n<30?U0[n]:n==100?"cien":TN[Math.floor(n/10)-3]+(n%10?" y "+U0[n%10]:"");
+const nE=n=>`<b>${n}</b> = <b>${n2(n)}</b>. `+(n<16?"0–15 arası sayılar ayrı kelimelerdir, ezberlenir.":n<30?"16–29 arası sayılar tek kelime yazılır (dieci-, veinti-).":n==100?"100 tek başına “cien” olur.":"30’dan sonra: onluk + y + birlik (treinta y cinco).");
+const nq=()=>{const n=R(101),x=U([n+1,n-1,n+10,n-10,n+2,+String(n).split("").reverse().join("")]).filter(v=>v>=0&&v<=100&&v!=n);return R(2)?mk(`<b>${n}</b> İspanyolca’da?`,n2(n),x.map(n2),nE(n)):mk(`<b>${n2(n)}</b> kaç eder?`,String(n),x.map(String),nE(n))};
+const VG="lunes=Pazartesi,martes=Salı,miércoles=Çarşamba,jueves=Perşembe,viernes=Cuma,sábado=Cumartesi,domingo=Pazar|enero=Ocak,febrero=Şubat,marzo=Mart,abril=Nisan,mayo=Mayıs,junio=Haziran,julio=Temmuz,agosto=Ağustos,septiembre=Eylül,octubre=Ekim,noviembre=Kasım,diciembre=Aralık|rojo=kırmızı,azul=mavi,verde=yeşil,amarillo=sarı,negro=siyah,blanco=beyaz,naranja=turuncu,rosa=pembe,gris=gri,marrón=kahverengi|madre=anne,padre=baba,hermano=erkek kardeş,hermana=kız kardeş,abuelo=büyükbaba,abuela=büyükanne,hijo=oğul,hija=kız evlat,primo=kuzen,tío=amca / dayı,tía=teyze / hala,esposa=eş (kadın)|casa=ev,agua=su,pan=ekmek,leche=süt,ciudad=şehir,escuela=okul,trabajo=iş,amigo=arkadaş,ventana=pencere,puerta=kapı".split("|").map(g=>g.split(",").map(x=>x.split("=")));
+const vq=()=>{const G=P(VG),[e,t]=P(G),x=`<b>${e}</b> = ${t}. Kelimeyi bir cümle içinde kullanarak tekrar etmek kalıcı öğrenmeye yardımcı olur.`;return R(2)?mk(`<b>${t}</b> İspanyolca’da nasıl denir?`,e,G.map(x=>x[0]),x):mk(`<b>${e}</b> ne demek?`,t,G.map(x=>x[1]),x)};
+const IQ="¿___ quieres beber?=qué|¿___ haces los domingos?=qué|¿___ es esto?=qué|¿___ comes hoy?=qué|¿___ significa esta palabra?=qué|¿___ necesitas?=qué|¿___ hora es?=qué|¿Con ___ vives?=quién|¿___ vive aquí?=quién|¿___ viene a la fiesta?=quién|¿___ habla español?=quién|¿___ llama por teléfono?=quién|¿___ abrió la puerta?=quién|¿De ___ es este libro?=quién|¿___ es tu cumpleaños?=cuándo|¿___ llegas a casa?=cuándo|¿___ empieza la clase?=cuándo|¿___ viajas a Madrid?=cuándo|¿___ es la fiesta?=cuándo|¿___ vuelves?=cuándo|¿___ cenamos?=cuándo|¿___ está el baño?=dónde|¿En ___ vives?=dónde|¿De ___ eres?=dónde|¿___ está mi libro?=dónde|¿___ queda la estación?=dónde|¿___ están las llaves?=dónde|¿___ está el supermercado?=dónde|¿___ te llamas?=cómo|¿___ estás?=cómo|¿___ se dice eso en español?=cómo|¿___ funciona esto?=cómo|¿___ se escribe tu nombre?=cómo|¿___ vas a la escuela?=cómo|¿___ cocinas el arroz?=cómo|¿___ cuesta el pan?=cuánto|¿___ dinero tienes?=cuánto|¿___ agua bebes?=cuánta|¿___ hermanos tienes?=cuántos|¿___ personas hay?=cuántas|¿___ libros hay en la mesa?=cuántos|¿___ tiempo necesitas?=cuánto|¿___ amigas tienes?=cuántas|¿___ leche quieres?=cuánta|¿___ estudias español?=por qué|¿___ estás triste?=por qué|¿___ no vienes?=por qué|¿___ llegas tarde?=por qué|¿___ lloras?=por qué|¿___ trabajas tanto?=por qué|¿___ no comes?=por qué|¿___ es tu número?=cuál|¿___ prefieres, el rojo o el azul?=cuál|¿___ es tu color favorito?=cuál|¿___ es tu dirección?=cuál|¿___ es tu teléfono?=cuál|¿___ de los dos quieres?=cuál|¿___ es tu comida favorita?=cuál".split("|").map(x=>x.split("="));
+const TRQ={"qué":"ne","quién":"kim","cuándo":"ne zaman","dónde":"nerede","cómo":"nasıl","por qué":"neden","cuál":"hangisi"},WH=["qué","quién","cuándo","dónde","cómo","por qué","cuál","cuánto"],CU=["cuánto","cuánta","cuántos","cuántas"];
+const iq=()=>{const[t,a]=P(IQ),c=a.startsWith("cuánt"),L=c?CU:WH,f=t.startsWith("¿___")?cap:x=>x;return mk(t.replace("___","<b>____</b>")+` <small>(${c?"ne kadar / kaç":TRQ[a]})</small>`,f(a),L.map(f),c?`<b>${a}</b> ne kadar / kaç demektir ve ardından gelen isimle cinsiyet ve sayıda uyuşur: cuánto (eril tekil), cuánta (dişil tekil), cuántos (eril çoğul), cuántas (dişil çoğul).`:`<b>${a}</b> = “${TRQ[a]}”.`+(a=="cuál"?" Seçenek içinden seçim veya numara, adres, renk gibi bilgi sorarken cuál; “nedir/ne” diye tanım sorarken qué kullanılır.":a=="por qué"?" Soru olarak “por qué” (ayrı, aksanlı) yazılır; cevap verirken “porque” (birleşik) kullanılır.":""))};
+const AL="¿Hay ____ en casa? (evde biri var mı?)=alguien|No hay ____ en casa. (evde kimse yok)=nadie|¿Quieres ____ de beber? (içecek bir şey)=algo|No quiero ____. (hiçbir şey istemiyorum)=nada|____ llama a la puerta. (biri kapıyı çalıyor)=alguien|No veo a ____. (kimseyi görmüyorum)=nadie|Necesito ____ para mañana. (yarın için bir şey)=algo|No tengo ____ que decir. (söyleyecek bir şeyim yok)=nada|____ vive aquí. (kimse burada yaşamıyor)=nadie|¿Conoces a ____ en Madrid? (Madrid’de tanıdığın biri)=alguien|No hay ____ en la mesa. (masada hiçbir şey yok)=nada|Quiero decirte ____. (sana bir şey söylemek istiyorum)=algo".split("|").map(x=>x.split("="));
+const al=()=>{if(R(10)<7){const[w,g]=P(NO),n=R(2),an=g=="f"?(n?"ninguna":"alguna"):(n?"ningún":"algún");return mk(n?`No tengo <b>____</b> ${w}.`:`¿Tienes <b>____</b> ${w}?`,an,["algún","alguna","ningún","ninguna"],`<b>${w}</b> ${g=="f"?"dişil":"eril"} olduğu için <b>${an}</b>. Alguno/ninguno eril tekil bir isimden önce algún/ningún olur (kısalır); dişilde alguna/ninguna kalır. ${n?"Olumsuz (ninguno): “hiç”.":"Olumlu (alguno): “herhangi bir / bir”."}`)}const[t,a]=P(AL),f=t.startsWith("____")?cap:x=>x;return mk(t.replace("____","<b>____</b>"),f(a),["alguien","nadie","algo","nada"].map(f),`<b>${a}</b>: ${{alguien:"biri (kişi, olumlu)",nadie:"hiç kimse (kişi, olumsuz)",algo:"bir şey (nesne, olumlu)",nada:"hiçbir şey (nesne, olumsuz)"}[a]}. Kişi için alguien/nadie, nesne için algo/nada kullanılır. Olumsuz sözcük fiilden sonra gelirse fiilden önce “no” da gerekir (No veo a nadie); fiilden önce gelirse “no” kullanılmaz.`)};
+const MXD=[["Presente","Alışkanlık veya genel durum → presente",["normalmente","todos los días","los lunes"]],["Indefinido","Bitmiş, tamamlanmış geçmiş zaman ifadesi → indefinido",["ayer","anoche","la semana pasada","el año pasado"]],["Imperfecto","Geçmişte süregelen alışkanlık veya betimleme → imperfecto",["antes","de niño","en mi infancia"]],["Pretérito perfecto","Henüz bitmemiş zaman dilimi (bu hafta, bu yıl) → pretérito perfecto",["esta semana","este mes","este año","esta mañana"]],["Ir a + infinitivo","Yakın gelecek ifadesi → ir a + mastar",["mañana","la próxima semana","el próximo año"]],["Estar + gerundio","Şu an devam eden eylem → estar + gerundio",["ahora mismo","en este momento"]]];
+const mx=()=>{const k=R(6),p=R(6),pn=["yo","tú","él / ella","nosotros","vosotros","ellos / ellas"][p],m=P(MXD[k][2]),v=P(RA),f=[C(v,"pr")[p],C(v,"in")[p],C(v,"im")[p],H[p]+" "+pp(v),C("ir","pr")[p]+" a "+v,C("estar","pr")[p]+" "+g(v)];return mk(`${cap(m)}, ${pn} <b>____</b> (${v}${mn(v)}).`,f[k],f.filter((_,i)=>i!=k),`<b>${m}</b> ifadesi: ${MXD[k][1]}. ${PR[p]} için doğru biçim: <b>${f[k]}</b>.`)};
+const T0=[
+{g:"A1",n:"Temel kelimeler",d:"Günler, aylar, renkler, aile ve günlük kelimeler.",f:vq},
+{g:"A1",n:"Artículos (el, la, un, una)",d:"Belirli / belirsiz tanımlıklar: cinsiyet ve çoğul.",f:ar},
+{g:"A1",n:"Çoğul ve tekil isimler",d:"-s, -es, -ces kuralları.",f:pq},
+{g:"A1",n:"Ser",d:"Kimlik, köken ve özellik: soy, eres, es…",f:sv(SER,"ser","estar")},
+{g:"A1",n:"Estar",d:"Yer ve geçici durumlar: estoy, estás, está…",f:sv(EST,"estar","ser")},
+{g:"A1",n:"Ser vs Estar",d:"Hangisini kullanmalı?",f:sve},
+{g:"A1",n:"Tener",d:"Sahip olma, yaş ve deyimler: tengo hambre…",f:sv(TEN,"tener","estar")},
+{g:"A1",n:"Hay vs Está / Están",d:"“Var” ve “bulunuyor” farkı.",f:hy},
+{g:"A1",n:"Presente: düzenli fiiller",d:"-ar, -er, -ir fiillerinin şimdiki zaman çekimi.",f:cj(RA,"pr")},
+{g:"A1",n:"Presente: düzensiz fiiller",d:"ir, tener, hacer, querer, dormir, pedir, salir…",f:cj(IRPV,"pr")},
+{g:"A1",n:"Verbos reflexivos",d:"me levanto, te duchas, se llama…",f:rq},
+{g:"A1",n:"Ir a + infinitivo",d:"Yakın gelecek: voy a estudiar.",f:ia},
+{g:"A1",n:"Gustar",d:"me gusta / me gustan.",f:gu},
+{g:"A1",n:"Posesivos",d:"mi, tu, su, nuestro, vuestro: sayı ve cinsiyet uyumu.",f:ps},
+{g:"A1",n:"Demostrativos",d:"este, ese, aquel ve çoğul / dişil halleri.",f:dq},
+{g:"A1",n:"Soru kelimeleri",d:"qué, quién, cuándo, dónde, cómo, cuánto, por qué, cuál.",f:iq},
+{g:"A1",n:"Sayılar (0–100)",d:"Rakamdan yazıya, yazıdan rakama.",f:nq},
+{g:"A2",n:"Indefinido: düzenli + yazım",d:"hablé, comiste, vivió… ve busqué, llegué, empecé.",f:cj(RA.concat(SP),"in")},
+{g:"A2",n:"Indefinido: düzensiz",d:"fui, estuve, tuve, hice, dijeron, pidió, leyó…",f:cj(Object.keys(IN),"in")},
+{g:"A2",n:"Pretérito perfecto",d:"he / has / ha + participio (hecho, dicho, escrito…).",f:pf},
+{g:"A2",n:"Pretérito imperfecto",d:"hablaba, comía, era, iba, veía.",f:cj(RA.concat(["ser","ir","ver"]),"im")},
+{g:"A2",n:"Estar + gerundio",d:"estoy comiendo, está leyendo, están durmiendo.",f:ge},
+{g:"A2",n:"Acabar de + infinitivo",d:"Yakın geçmiş: acabo de comer.",f:ab},
+{g:"A2",n:"Alguno, ninguno, alguien, nadie…",d:"algún, ningún, alguien, nadie, algo, nada.",f:al},
+{g:"A2",n:"Karışık zaman çekimleri",d:"Presente, indefinido, imperfecto, perfecto, ir a ve estar + gerundio bir arada.",f:mx}];
+/* konu başına kural özeti */
+const RL=["Yeni kelimeleri cümle içinde tekrar ederek öğren. İsimleri cinsiyetiyle (el / la) birlikte ezberle.",
+"el / la / los / las belirli (bilinen), un / una / unos / unas belirsiz (ilk kez söz edilen) içindir. Eril: el, un. Dişil: la, una. Çoğul: los, las, unos, unas.",
+"Ünlüyle biten isimler +s (casa → casas), ünsüzle biten +es (ciudad → ciudades), -z ile biten z→c + es (lápiz → lápices).",
+"SER: soy, eres, es, somos, sois, son. Kimlik, meslek, uyruk, köken, kalıcı özellik, saat ve tarih için.",
+"ESTAR: estoy, estás, está, estamos, estáis, están. Yer ve geçici durum / duygu için.",
+"Ser = ne / kim olduğu (kalıcı), estar = nerede / nasıl olduğu (geçici). Yer bildirirken genelde estar kullanılır.",
+"TENER: tengo, tienes, tiene, tenemos, tenéis, tienen. Sahip olma, yaş (tengo 20 años) ve hambre, sed, frío, calor, sueño, miedo, prisa gibi durumlar için.",
+"Hay = var (tekil ve çoğul için aynı, belirsiz isimle). Está / están = belirli, bilinen bir şeyin yeri.",
+"Kökü al, eki ekle. -ar: o, as, a, amos, áis, an. -er: o, es, e, emos, éis, en. -ir: o, es, e, imos, ís, en.",
+"Düzensiz fiillerde kök değişimi (e→ie, o→ue, e→i), yo biçiminde -go (tengo, hago, salgo) ya da tamamen özel çekim olur; ezberlemek gerekir.",
+"Zamirler: me, te, se, nos, os, se. Zamir çekimli fiilin önüne gelir ve özneyle uyumludur.",
+"Ir (voy, vas, va, vamos, vais, van) + a + mastar = yakın gelecek.",
+"Gustar sevilen şeye uyar: tekil / mastar → gusta, çoğul → gustan. A mí me, a ti te, a él le, a nosotros nos, a vosotros os, a ellos les.",
+"mi, tu, su tek biçimlidir; nuestro/a, vuestro/a ismin cinsiyetine uyar. Hepsi sahip olunan isim çoğulsa -s alır.",
+"este (yakın), ese (orta), aquel (uzak). Dişil: esta, esa, aquella. Çoğul: estos / estas, esos / esas, aquellos / aquellas.",
+"qué (ne), quién (kim), cuándo (ne zaman), dónde (nerede), cómo (nasıl), por qué (neden), cuál (hangisi), cuánto / a / os / as (ne kadar, kaç; isimle uyumlu).",
+"16–29 arası tek kelime (dieciséis, veintiuno). 30’dan sonra onluk + y + birlik (treinta y dos). 100 tek başına cien.",
+"Düzenli: -ar → é, aste, ó, amos, asteis, aron; -er / -ir → í, iste, ió, imos, isteis, ieron. -car, -gar, -zar fiillerinde yo biçiminde yazım değişir: c→qu, g→gu, z→c.",
+"Düzensiz kökler vurgusuz ek alır: -e, -iste, -o, -imos, -isteis, -ieron (decir / traer: -eron). Ser ve ir aynıdır: fui, fuiste, fue…",
+"he, has, ha, hemos, habéis, han + participio. -ar → -ado, -er / -ir → -ido. Düzensiz: hecho, dicho, visto, puesto, escrito, abierto, vuelto, roto.",
+"-ar: aba, abas, aba, ábamos, abais, aban. -er / -ir: ía, ías, ía, íamos, íais, ían. Düzensiz yalnızca ser (era), ir (iba), ver (veía). Alışkanlık ve geçmişteki durum için.",
+"Estar çekilir + gerundio. -ar → -ando, -er / -ir → -iendo. Ünlüden sonra -iendo → -yendo (leer → leyendo).",
+"Acabar çekilir + de + mastar = az önce yaptı.",
+"alguien / nadie kişi, algo / nada nesne için. Alguno / ninguno eril tekil isimden önce algún / ningún olur. İspanyolcada çift olumsuz doğrudur: No veo a nadie.",
+"Zaman ifadesine bak: ayer / la semana pasada → indefinido; antes / de niño → imperfecto; esta semana / este año → perfecto; mañana → ir a + mastar; ahora mismo → estar + gerundio; todos los días → presente."];
+T0.forEach((t,i)=>t.r=RL[i]);
+/* ---- yeni veri ve üreticiler ---- */
+T0[8].w={t:"pr",L:RA};T0[9].w={t:"pr",L:IRPV};T0[10].w={t:"rf",L:RFL};T0[17].w={t:"in",L:RA.concat(SP)};T0[18].w={t:"in",L:Object.keys(IN)};T0[19].w={t:"pf",L:PV};T0[20].w={t:"im",L:RA.concat(["ser","ir","ver"])};T0[21].w={t:"ge",L:GV};
+const pc_=s=>s.split(";").map(c=>{const[k,n,p]=c.split("|");return{k,n,w:p.split(",").map(x=>x.split("="))}});
+const VD=pc_("aile|Aile|madre=anne,padre=baba,hermano=erkek kardeş,hermana=kız kardeş,abuelo=büyükbaba,abuela=büyükanne,hijo=oğul,hija=kız evlat,primo=kuzen,tío=amca / dayı,tía=teyze / hala,esposo=koca,esposa=eş (kadın),sobrino=yeğen,nieto=torun,padres=ebeveynler;mevsim|Mevsimler|primavera=ilkbahar,verano=yaz,otoño=sonbahar,invierno=kış,estación=mevsim,vacaciones=tatil,calor=sıcaklık,frío=soğuk,nieve=kar,lluvia=yağmur,sol=güneş,viento=rüzgâr;gun|Günler|lunes=Pazartesi,martes=Salı,miércoles=Çarşamba,jueves=Perşembe,viernes=Cuma,sábado=Cumartesi,domingo=Pazar,hoy=bugün,mañana=yarın,ayer=dün,semana=hafta,fin de semana=hafta sonu;ay|Aylar|enero=Ocak,febrero=Şubat,marzo=Mart,abril=Nisan,mayo=Mayıs,junio=Haziran,julio=Temmuz,agosto=Ağustos,septiembre=Eylül,octubre=Ekim,noviembre=Kasım,diciembre=Aralık,mes=ay,año=yıl;hayvan|Hayvanlar|perro=köpek,gato=kedi,pájaro=kuş,pez=balık,caballo=at,vaca=inek,cerdo=domuz,oveja=koyun,conejo=tavşan,ratón=fare,pollo=tavuk,elefante=fil,león=aslan,mono=maymun,tortuga=kaplumbağa,oso=ayı;mutfak|Mutfak eşyaları|cuchara=kaşık,tenedor=çatal,cuchillo=bıçak,plato=tabak,vaso=bardak,taza=fincan,olla=tencere,sartén=tava,botella=şişe,nevera=buzdolabı,horno=fırın,silla=sandalye,servilleta=peçete,jarra=sürahi;kiyafet|Kıyafetler|camisa=gömlek,pantalón=pantolon,falda=etek,vestido=elbise,zapatos=ayakkabı,calcetines=çorap,chaqueta=ceket,abrigo=palto,sombrero=şapka,camiseta=tişört,jersey=kazak,bufanda=atkı,guantes=eldiven,gafas=gözlük,cinturón=kemer,bolso=çanta;renk|Renkler|rojo=kırmızı,azul=mavi,verde=yeşil,amarillo=sarı,negro=siyah,blanco=beyaz,naranja=turuncu,rosa=pembe,gris=gri,marrón=kahverengi,morado=mor,claro=açık,oscuro=koyu;meslek|Meslekler|médico=doktor,profesor=öğretmen,enfermero=hemşire,abogado=avukat,ingeniero=mühendis,cocinero=aşçı,camarero=garson,policía=polis,bombero=itfaiyeci,conductor=şoför,panadero=fırıncı,peluquero=kuaför,secretario=sekreter,cantante=şarkıcı,estudiante=öğrenci,dentista=diş hekimi;yiyecek|Yiyecekler|pan=ekmek,arroz=pilav,carne=et,pescado=balık eti,huevo=yumurta,queso=peynir,sopa=çorba,ensalada=salata,manzana=elma,naranja=portakal,plátano=muz,tomate=domates,patata=patates,fresa=çilek,uva=üzüm,pasta=makarna,azúcar=şeker;icecek|İçecekler|agua=su,leche=süt,café=kahve,té=çay,zumo=meyve suyu,vino=şarap,cerveza=bira,refresco=gazlı içecek,limonada=limonata,agua mineral=maden suyu,chocolate caliente=sıcak çikolata,batido=milkshake;vucut|Vücut|cabeza=baş,mano=el,pie=ayak,brazo=kol,pierna=bacak,ojo=göz,nariz=burun,boca=ağız,oreja=kulak,pelo=saç,cara=yüz,espalda=sırt,dedo=parmak,diente=diş,corazón=kalp,estómago=mide;ev|Ev ve odalar|cocina=mutfak,baño=banyo,dormitorio=yatak odası,salón=oturma odası,jardín=bahçe,puerta=kapı,ventana=pencere,cama=yatak,sofá=koltuk,escalera=merdiven,techo=tavan,suelo=zemin,pared=duvar,garaje=garaj,terraza=teras,llave=anahtar;okul|Okul|libro=kitap,cuaderno=defter,bolígrafo=tükenmez kalem,lápiz=kurşun kalem,goma=silgi,mochila=sırt çantası,pizarra=tahta,clase=sınıf,examen=sınav,deberes=ödev,regla=cetvel,tijeras=makas,mapa=harita,diccionario=sözlük,biblioteca=kütüphane;sehir|Şehir ve yerler|calle=sokak,plaza=meydan,banco=banka,hospital=hastane,farmacia=eczane,supermercado=market,restaurante=restoran,museo=müze,estación de tren=tren istasyonu,aeropuerto=havalimanı,iglesia=kilise,parque=park,cine=sinema,correos=postane,panadería=fırın,tienda=dükkan;ulasim|Ulaşım|coche=araba,autobús=otobüs,tren=tren,avión=uçak,barco=gemi,bicicleta=bisiklet,metro=metro,taxi=taksi,moto=motosiklet,billete=bilet,parada=durak,carretera=karayolu,semáforo=trafik ışığı,puerto=liman,viaje=yolculuk,maleta=bavul;hava|Hava durumu|hace sol=hava güneşli,hace calor=hava sıcak,hace frío=hava soğuk,hace viento=hava rüzgârlı,llueve=yağmur yağıyor,nieva=kar yağıyor,nublado=bulutlu,tormenta=fırtına,nube=bulut,temperatura=sıcaklık derecesi,cielo=gökyüzü,niebla=sis,hielo=buz,luna=ay (gök cismi),estrella=yıldız;selam|Selamlaşma ve nezaket|hola=merhaba,adiós=hoşça kal,buenos días=günaydın,buenas tardes=iyi günler,buenas noches=iyi geceler,gracias=teşekkürler,por favor=lütfen,perdón=pardon,de nada=rica ederim,lo siento=üzgünüm,hasta luego=sonra görüşürüz,mucho gusto=memnun oldum,bienvenido=hoş geldin,hasta mañana=yarın görüşürüz");
+const VA=pc_("duygu|Duygu ve durum|feliz=mutlu,triste=üzgün,cansado=yorgun,contento=memnun,enfadado=kızgın,nervioso=gergin,tranquilo=sakin,aburrido=sıkılmış,ocupado=meşgul,preocupado=endişeli,sorprendido=şaşırmış,enfermo=hasta,sano=sağlıklı,libre=serbest;gorunus|Dış görünüş|alto=uzun boylu,bajo=kısa boylu,delgado=zayıf,gordo=şişman,guapo=yakışıklı,feo=çirkin,joven=genç,viejo=yaşlı,rubio=sarışın,moreno=esmer,pequeño=küçük,grande=büyük,bonito=güzel,fuerte=güçlü;karakter|Karakter|simpático=sempatik,antipático=itici,amable=nazik,inteligente=zeki,divertido=eğlenceli,serio=ciddi,trabajador=çalışkan,perezoso=tembel,generoso=cömert,tímido=utangaç,valiente=cesur,paciente=sabırlı,honesto=dürüst,educado=terbiyeli");
+const AC=VD.concat(VA);
+const msp=w=>U([w.normalize("NFD").replace(/[\u0300-\u036f]/g,""),w.length>3?w[0]+w[2]+w[1]+w.slice(3):w+"s",w.slice(0,-1)+(/o$/.test(w)?"a":"o"),w.replace(/[aeiou]/,x=>"eiouea"["aeiou".indexOf(x)])]).filter(x=>x!=w);
+const vg=C_=>()=>{const c=P(C_),G=c.w,[e,t]=P(G),k=R(5);
+if(k==1)return mk(`<b>${e}</b> ne demek?`,t,G.map(x=>x[1]));
+if(k==2){const o=P(AC.filter(x=>x!=c)),od=P(o.w)[0],r=S(G).slice(0,3).map(x=>x[0]);return mk(`Hangisi “${c.n}” grubuna <b>ait değil</b>? <small>(${S([od,...r]).join(" · ")})</small>`,od,r)}
+if(k==3)return mk(`Doğru yazılış hangisi? <small>(${t})</small>`,e,msp(e));
+return mk(`<b>${t}</b> İspanyolca’da nasıl denir?`,e,G.map(x=>x[0]))};
+const fq=L=>()=>{const v=P(L),k=R(4),L2=S(L).slice(0,6);
+if(k==0)return mk(`<b>${v}</b> ne demek?`,M[v],L2.map(x=>M[x]));
+if(k==1)return mk(`<b>${M[v]}</b> İspanyolca’da?`,v,L2);
+if(k==2){const p=R(6),f=C(v,"pr");return mk(`${PR[p]} <b>____</b> (${v}${mn(v)})`,f[p],f.filter((_,i)=>i!=p))}
+const f=C(v,"pr"),r=reg(v,"pr");return mk(`<b>${v}</b> fiilinin <b>yo</b> çekimi hangisi?`,f[0],[r[0],f[1],f[2],r[1]])};
+const AJ="alto,bajo,bonito,feo,delgado,gordo,simpático,antipático,divertido,aburrido,cansado,contento,nuevo,viejo,rojo,pequeño,grande,inteligente,fácil,difícil,feliz,azul,verde,amable,fuerte,trabajador".split(",");
+const af=(a,g,pl)=>{let s=a;if(g=="f"){if(a.endsWith("o"))s=a.slice(0,-1)+"a";else if(a.endsWith("or"))s=a+"a"}return pl?plr(s):s};
+const ajq=()=>{const[w,g]=P(NO),a=P(AJ),pl=R(2),m=g=="m",art=pl?(m?"los":"las"):(m?"el":"la"),n=pl?plr(w):w,c=af(a,g,pl);return mk(`${cap(art)} ${n} ${pl?"son":"es"} <b>____</b> (${a})`,c,[af(a,g,!pl),af(a,m?"f":"m",pl),af(a,m?"f":"m",!pl),c.replace(/e(s?)$/,"a$1"),c.replace(/e(s?)$/,"o$1"),c+"a"])};
+const OP="grande=pequeño,alto=bajo,bueno=malo,nuevo=viejo,caro=barato,fácil=difícil,rápido=lento,limpio=sucio,caliente=frío,lleno=vacío,fuerte=débil,feliz=triste,largo=corto,abierto=cerrado,gordo=delgado".split(",").map(x=>x.split("=")),OA=OP.flat();
+const zq=()=>{const[a,b]=P(OP);return R(2)?mk(`<b>${a}</b> sözcüğünün zıt anlamlısı?`,b,OA.filter(x=>x!=a)):mk(`<b>${b}</b> sözcüğünün zıt anlamlısı?`,a,OA.filter(x=>x!=b))};
+const CN=["","ciento","doscientos","trescientos","cuatrocientos","quinientos","seiscientos","setecientos","ochocientos","novecientos"];
+const n3=n=>n<100?n2(n):n==100?"cien":CN[Math.floor(n/100)]+(n%100?" "+n2(n%100):"");
+const n4=n=>n<1000?n3(n):(n<2000?"mil":U0[Math.floor(n/1000)]+" mil")+(n%1000?" "+n3(n%1000):"");
+const nm=(lo,hi)=>()=>{const r=()=>lo+R(hi-lo+1),n=r(),k=R(5),x=U([n+1,n-1,n+10,n-10,n+100,n-100,n+2,+String(n).split("").reverse().join("")]).filter(v=>v>=0&&v!=n);
+if(k==0)return mk(`<b>${n}</b> İspanyolca’da?`,n4(n),x.map(n4));
+if(k==1)return mk(`<b>${n4(n)}</b> kaç eder?`,String(n),x.map(String));
+if(k==2){const m=Math.min(n,hi-2);return mk(`Sıradaki sayı: ${n4(m)}, ${n4(m+1)}, <b>____</b>`,n4(m+2),[m+3,m+1,m+4,m-1,m+5].map(n4))}
+if(k==3){const a=lo+R(Math.floor((hi-lo)/2)+1),b=1+R(Math.max(1,hi-a)),s=a+b;return mk(`${n4(a)} + ${n4(b)} = <b>____</b>`,String(s),[s+1,s-1,s+10,s-10,s+100].filter(v=>v>=0).map(String))}
+const q=U([n,r(),r(),r()]);return mk(`En büyük sayı hangisi? <small>(${q.join(" · ")})</small>`,n4(Math.max(...q)),q.map(n4))};
+const T=[
+{g:"A1",s:"Temel kelimeler",n:"Karışık kelimeler",d:"Tüm temel kelime gruplarından karışık sorular.",f:vg(VD)},
+...VD.map(c=>({g:"A1",s:"Temel kelimeler",n:c.n,d:c.n+" ile ilgili kelimeler.",f:vg([c])})),
+{g:"A1",s:"Fiiller",n:"Düzenli fiiller",d:"-ar, -er, -ir fiilleri: anlamlar ve presente çekimi.",f:fq(RA),w:{t:"pr",L:RA}},
+{g:"A1",s:"Fiiller",n:"Düzensiz fiiller",d:"ser, estar, ir, tener, hacer… anlamlar ve çekimler.",f:fq(IRPV),w:{t:"pr",L:IRPV}},
+...VA.map(c=>({g:"A1",s:"Sıfatlar",n:c.n,d:c.n+" sıfatları.",f:vg([c])})),
+{g:"A1",s:"Sıfatlar",n:"Zıt anlamlılar",d:"grande ↔ pequeño gibi karşıt sıfatlar.",f:zq},
+{g:"A1",s:"Sıfatlar",n:"Sıfat uyumu",d:"Cinsiyet ve sayıya göre sıfat: alto, alta, altos, altas.",f:ajq},
+...T0.slice(1,16),
+{g:"A1",s:"Sayılar",n:"0–100",d:"Rakam ↔ yazı, sıradaki sayı, toplama, en büyük sayı.",f:nm(0,100)},
+{g:"A1",s:"Sayılar",n:"100–1000",d:"ciento, doscientos… novecientos, mil.",f:nm(100,1000)},
+{g:"A1",s:"Sayılar",n:"1000–10.000",d:"mil, dos mil… diez mil.",f:nm(1000,10000)},
+...T0.slice(17)];
+const TL={pr:"Presente",in:"Indefinido",im:"Imperfecto",pf:"Pretérito perfecto",ge:"Estar + gerundio",rf:"Presente (dönüşlü)"};
+const wf=(t,v)=>[0,1,2,3,4,5].map(i=>t=="pf"?H[i]+" "+pp(v):t=="ge"?C("estar","pr")[i]+" "+g(v):t=="rf"?RF[i]+" "+C(v,"pr")[i]:C(v,t)[i]);
+const PR0=["Yo","Tú","Él / Ella","Nosotros","Vosotros","Ellos / Ellas"];
+/* ---- arayüz ---- */
+let ti=0,md="t",qs=[],st={},lastInp=null;
+const gen=(f,n=50)=>{const seen=new Set,o=[];for(let k=0;o.length<n&&k<4000;k++){const q=f();if(!seen.has(q.t)){seen.add(q.t);o.push(q)}}return o};
+const nz=s=>s.toLowerCase().replace(/\(.*?\)/g,"").replace(/[¿¡?!.,]/g,"").replace(/\s+/g," ").trim(),
+na=s=>nz(s).normalize("NFD").replace(/[\u0300-\u036f]/g,""),
+chk=(v,a)=>{const x=nz(v);if(!x)return 0;const A=a.split(" / ");if(A.some(y=>nz(y)==x))return 2;const y=na(v);return A.some(z=>na(z)==y)?1:0},
+esc=s=>s.replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
+const mds=i=>{const t=T[i];if(!t.ms){t.bl=gen(t.f,8).every(q=>/____/.test(q.t));t.ms=["t","f"].concat(t.bl?["c"]:[],t.w?["w"]:[])}return t.ms};
+const ML=m=>m=="f"?(T[ti].bl?"Boşluk doldurma":"Yazarak cevapla"):({t:"Test",c:"Cümle seç",w:"Fiil çekimi"})[m];
+const toC=q=>({t:"Hangi cümle doğru?",o:q.o.map(x=>q.t.replace(/<b>____<\/b>/,"<b>"+x+"</b>")),a:q.a});
+const mkq=()=>{const t=T[ti];if(md=="w"){qs=S(t.w.L).slice(0,12).map(v=>({v,t:`<b>${v}</b>${mn(v)} <small>– ${TL[t.w.t]}</small>`,fm:wf(t.w.t,v)}))}else{qs=gen(t.f);if(md=="c")qs=qs.map(toC)}};
+const res=i=>{const s=st[i];if(!s)return 0;if(s.c!=null)return s.c<0?3:s.c==qs[i].a?1:2;return s.z};
+const hd=i=>`<div class="t"><span class="n">${i+1}.</span>${qs[i].t}</div>`;
+const tcard=i=>{const q=qs[i],s=st[i];return`<div class="q" id="c${i}">${hd(i)}${q.o.map((o,j)=>`<button class="op${s?(j==q.a?" ok":j==s.c?" no":""):""}" data-q="${i}" data-o="${j}"${s?" disabled":""}>${o}</button>`).join("")}${s?`<div class="fb">${s.c<0?"Cevap: <b>"+q.o[q.a]+"</b>":s.c==q.a?"✓ Doğru!":"✗ Doğru cevap: <b>"+q.o[q.a]+"</b>"}</div>`:`<button class="sh" data-q="${i}" data-o="-1">Cevabı gör</button>`}</div>`};
+const fcard=i=>{const q=qs[i],s=st[i],a=q.o[q.a];return`<div class="q" id="c${i}">${hd(i)}<div class="wr"><input class="in${s&&s.z!=3?(s.r?s.r==2?" ok":" am":" no"):""}" id="i${i}_0" data-i="${i}" data-j="0" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Cevabını yaz" value="${s?esc(s.v):""}"${s?" disabled":""}></div>${s?`<div class="fb">${s.z==3?"Cevap: <b>"+a+"</b>":s.z==1?(s.r==2?"✓ Doğru!":"✓ Doğru, ama yazımı: <b>"+a+"</b> (aksanlara dikkat)"):"✗ Doğru cevap: <b>"+a+"</b>"}</div>`:`<button class="ck" data-k="${i}">Kontrol et</button> <button class="sh" data-q="${i}" data-o="-1">Cevabı gör</button>`}</div>`};
+const wcard=i=>{const q=qs[i],s=st[i];return`<div class="q" id="c${i}">${hd(i)}${q.fm.map((f,j)=>`<div class="wr"><label for="i${i}_${j}">${PR0[j]}</label><input class="in${s?(s.r[j]==2?" ok":s.r[j]==1?" am":s.r[j]==0?" no":""):""}" id="i${i}_${j}" data-i="${i}" data-j="${j}" autocomplete="off" autocapitalize="off" spellcheck="false" value="${s?esc(s.v[j]):""}"${s?" disabled":""}>${s&&s.r[j]!=2?`<span class="ans">${f}</span>`:""}</div>`).join("")}${s?`<div class="fb">${s.z==1?"✓ Hepsi doğru!":s.z==3?"Cevaplar yukarıda.":"✗ Yeşil doğru, kırmızı yanlış, sarı ise aksan hatası."}</div>`:`<button class="ck" data-k="${i}">Kontrol et</button> <button class="sh" data-q="${i}" data-o="-1">Cevapları gör</button>`}</div>`};
+const card=i=>md=="w"?wcard(i):md=="f"?fcard(i):tcard(i);
+const sc=()=>{let a=0,b=0,c=0;qs.forEach((_,i)=>{const r=res(i);r==1?a++:r==2?b++:r==3&&c++});const n=qs.length,d=a+b;$("#sc").innerHTML=`<div class="sr"><span class="ok"><b>${a}</b> doğru</span><span class="no"><b>${b}</b> yanlış</span><span>${c} bakıldı</span><span>${n-a-b-c} kaldı</span><span class="pc">%${d?Math.round(a/d*100):0}</span></div><div class="bar"><i style="width:${a/n*100}%"></i><i class="r" style="width:${b/n*100}%"></i></div>`+(md=="f"||md=="w"?`<div class="ac">${"áéíóúüñ¿¡".split("").map(x=>`<button class="ab" data-ch="${x}">${x}</button>`).join("")}</div>`:"")};
+const draw=()=>{const t=T[ti];$("#main").innerHTML=`<span class="tag">${t.g}</span>${t.s?`<span class="sec">${t.s}</span>`:""}<h1>${t.n}</h1><p class="d">${t.d}</p><div class="tabs">${mds(ti).map(m=>`<button class="tb${m==md?" on":""}" data-m="${m}">${ML(m)}</button>`).join("")}</div><div id="sc" class="sc"></div>${qs.map((_,i)=>card(i)).join("")}`;sc();document.querySelectorAll("nav button").forEach((b,i)=>b.classList.toggle("on",i==ti))};
+const load=(i,m)=>{ti=i;m=m||md;md=mds(i).includes(m)?m:"t";mkq();st={};draw();scrollTo(0,0)};
+const rd=i=>{$("#c"+i).outerHTML=card(i);sc()};
+const check=i=>{if(st[i])return;const q=qs[i];if(md=="w"){const v=q.fm.map((_,j)=>$("#i"+i+"_"+j).value);if(!v.some(x=>x.trim()))return;const r=q.fm.map((f,j)=>chk(v[j],f));st[i]={v,r,z:r.every(x=>x)?1:2}}else{const v=$("#i"+i+"_0").value;if(!v.trim())return;const r=chk(v,q.o[q.a]);st[i]={v,r,z:r?1:2}}rd(i);const nx=$("#i"+(i+1)+"_0");if(nx)nx.focus()};
+let h="";["A1","A2"].forEach(x=>{let s0="";h+=`<h3>${x=="A1"?"A1 – Temel":"A2 – Geçmiş &amp; ileri"}</h3>`;T.forEach((t,i)=>{if(t.g!=x)return;if(t.s&&t.s!=s0)h+=`<h4>${t.s}</h4>`;s0=t.s||"";h+=`<button data-t="${i}"${t.s?' class="sub"':""}>${t.n}</button>`})});$("#nav").innerHTML=h;
+document.addEventListener("focusin",e=>{if(e.target.classList&&e.target.classList.contains("in"))lastInp=e.target});
+document.addEventListener("pointerdown",e=>{if(e.target.closest&&e.target.closest(".ab"))e.preventDefault()});
+document.addEventListener("keydown",e=>{const t=e.target;if(e.key=="Enter"&&t.classList&&t.classList.contains("in")){e.preventDefault();const i=+t.dataset.i,j=+t.dataset.j,n=$("#i"+i+"_"+(j+1));n?n.focus():check(i)}});
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b){if(!e.target.closest("nav"))document.body.classList.remove("open");return}
+if(b.dataset.t!=null){load(+b.dataset.t);document.body.classList.remove("open")}
+else if(b.dataset.m){load(ti,b.dataset.m)}
+else if(b.dataset.ch!=null){const el=lastInp;if(el&&!el.disabled){const a=el.selectionStart==null?el.value.length:el.selectionStart,z=el.selectionEnd==null?a:el.selectionEnd;el.setRangeText(b.dataset.ch,a,z,"end");el.focus()}}
+else if(b.dataset.k!=null){check(+b.dataset.k)}
+else if(b.dataset.q!=null){const i=+b.dataset.q,o=+b.dataset.o;if(!st[i]){if(md=="w")st[i]={v:qs[i].fm.map((_,j)=>$("#i"+i+"_"+j).value),r:qs[i].fm.map(()=>3),z:3};else if(md=="f")st[i]={v:"",r:3,z:3};else st[i]={c:o};rd(i)}}
+else if(b.id=="rf"){load(ti);const s=b.firstElementChild;s.classList.remove("sp");void s.offsetWidth;s.classList.add("sp")}
+else if(b.id=="mb"){e.stopPropagation();document.body.classList.toggle("open")}});
+load(0);
+</script></body></html>
